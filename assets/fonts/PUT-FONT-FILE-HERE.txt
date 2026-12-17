@@ -1,0 +1,3 @@
+Put the authors' new Unicode Ol Chiki font here, named:
+  ol-chiki-unicode.ttf
+The download button on fonts.html already points at this file.
