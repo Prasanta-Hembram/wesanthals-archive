@@ -263,6 +263,45 @@ English.
 * **This archive's own markup, stylesheet and scripts** — released for the
   Wesanthals E-Group to use, change and host as it wishes.
 
-## 12. Contact
+## 12. Permission to translate
+
+The permission to **host** the original site does not, by itself, cover
+**translation**. Under the Indian Copyright Act 1957 (s. 14(a)(v)) translation is
+one of the exclusive rights of the copyright owner, and an unauthorised
+translation is a derivative work. The interface translations on this site
+therefore need their own written permission from the authors.
+
+**What the site says until that arrives.** `about.html` carries a
+*Permission to translate* box that states plainly that the translations were made
+for this archive edition, that they appear beside the English and never replace
+it, and that approval is awaited. The English text remains the authoritative
+version on every page.
+
+**When the authors reply**, update that box in `about.html` (or in
+`site_src/build.py`, the `about` block, and rebuild):
+
+```html
+<p class="notice-small">Permission requested: <span class="fill">17 December 2026</span>
+&middot; Permission granted: <span class="fill">4 January 2027, e-mail from N. C. Murmu</span>
+&middot; Translations prepared by: <span class="fill">your name</span></p>
+```
+
+and replace the sentence beginning *"Status of that permission."* with the fact of
+the grant, naming the date and the scope the authors agreed to. Keep the original
+e-mail with the site's records.
+
+**If permission is refused or never answered**, the honest options are:
+
+1. Remove the language switcher and publish the English archive only — delete the
+   `.lang` block from the page template and the `data-i18n` attributes stop
+   mattering.
+2. Keep the translations unpublished, or publish them privately for the authors
+   to review before they go public.
+3. Publish under a licence the authors choose, if they offer one.
+
+Never present the translations as the authors' own work, and never let a
+translation stand in place of the original text.
+
+## 13. Contact
 
 `webmaster@wesanthals.org` (address from the original site).

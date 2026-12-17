@@ -191,6 +191,7 @@ pre.chart { margin: 0 0 1.4rem; }
   margin: -.5rem 0 1.4rem;
 }
 .muted { color: var(--ink-mute); }
+.fill { color: var(--gold); font-style: italic; }
 
 /* ------------------------------------------------------------------ hero */
 .hero { padding-top: .5rem; }
